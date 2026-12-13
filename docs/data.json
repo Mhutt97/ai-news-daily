@@ -20,7 +20,7 @@
     "benefit": "Systemic Third-Party & FCA Oversight (Wisevoter): Confirms that as AI moves into core UK financial infrastructure, supervisory reviews will focus heavily on operational resilience and Critical Third Party (CTP) concentration.",
     "risk_angle": "Concentrated reliance on a single foundation model vendor without tested fallback procedures violates PRA/FCA operational resilience expectations.",
     "action_item": "Update your Outsourcing and Critical Third Party (CTP) register to inventory all external LLM APIs, cloud AI endpoints, and embedded SaaS AI dependencies across finance and operations.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-ae16fc84",
@@ -138,29 +138,6 @@
     "is_new": false
   },
   {
-    "id": "item-f0ab1d2b",
-    "title": "UK FCA says Meta declined joint testing before Muse shopping-agent launch",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1pMnFhbTI2SzZKS1B0QVMxSmVTVEhpU21YSEpJWGR6SjJXMU9TMWpXREVHeC1sLXNCakJQRlBZVzlFZw?oc=5",
-    "source": "Digg",
-    "pub_domain": "ukfinance.org.uk",
-    "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-05 18:25 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 99,
-    "cfo_score": 98,
-    "audit_score": 100,
-    "fpa_score": 99,
-    "tier": "High UK Finance Impact",
-    "func_tag": "🏛️ FCA & Regulation",
-    "summary": "Global law firm Digg examines findings from the Bank of England and FCA survey showing accelerating AI adoption across UK financial services. While institutions report strong productivity gains in back-office operations and risk analytics, regulators flag growing systemic reliance on a concentrated group of cloud and frontier LLM providers.",
-    "raw_summary": "",
-    "benefit": "Systemic Third-Party & FCA Oversight (Digg): Confirms that as AI moves into core UK financial infrastructure, supervisory reviews will focus heavily on operational resilience and Critical Third Party (CTP) concentration.",
-    "risk_angle": "Concentrated reliance on a single foundation model vendor without tested fallback procedures violates PRA/FCA operational resilience expectations.",
-    "action_item": "Update your Outsourcing and Critical Third Party (CTP) register to inventory all external LLM APIs, cloud AI endpoints, and embedded SaaS AI dependencies across finance and operations.",
-    "is_new": false
-  },
-  {
     "id": "item-7cf7ec3d",
     "title": "AI agents in finance must answer to a named human, ACCA report says",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JdjEzc29UUmhzN2ZHUGJEX1o1U05DeDBfWTF4djZpNkRwM0JzM0c4RnNtVmFpbjJtUmNGamtnUkJub1dVM2Y3MDc5bVVSdFdtMFQ0Um5SWW1DM0dBNDVrbmxOSGUyc2NlaHJsbExKR3M3YUZEdXNN?oc=5",
@@ -227,7 +204,7 @@
     "benefit": "CFO Value Realisation (The Bitcoin Faithful): Focuses on converting AI software spend into measurable close-cycle speed, working-capital discipline, and P&L productivity.",
     "risk_angle": "Expanding enterprise AI licenses without auditable productivity KPIs leads to SaaS sprawl and unrecovered software overhead.",
     "action_item": "Require every active AI pilot in your finance function to report baseline vs. post-deployment hours saved and error-rate reductions before approving annual license renewals.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-2a2e3890",
@@ -250,7 +227,7 @@
     "benefit": "Procured SaaS AI Assurance (MLQ.ai): Directly impacts UK CFOs, procurement heads, and internal auditors who sign off on ERP, spend-management, and FP&A renewals bundling third-party AI.",
     "risk_angle": "Procuring SaaS platforms with embedded AI without contractual audit rights leaves UK firms unable to evidence control effectiveness to external auditors or regulators.",
     "action_item": "Add a mandatory Vendor AI Governance & Data Lineage Questionnaire to finance software procurement and renewal checklists, requiring zero-training attestations and sub-processor disclosure.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-c49f862c",
@@ -368,6 +345,75 @@
     "is_new": false
   },
   {
+    "id": "item-5052c0ad",
+    "title": "The future of audit in the UK",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96WmVZZzh1ODNyMzU1YmZwWWIxZnQ1ZkpXWUNnTG1jOXl3WlY3WnV4ZWFmYXFyNmJydkZUOUVoNElqQi1hQVViN21wUzFKZlAxeVRBdE5yNlZSdURJWUJRZQ?oc=5",
+    "source": "EY",
+    "pub_domain": "ey.com",
+    "category": "UK Finance & CFO AI",
+    "published_at": "2026-12-13 03:15 UTC",
+    "date_key": "2026-12-13",
+    "date_label": "13 Dec 2026",
+    "score": 90,
+    "cfo_score": 100,
+    "audit_score": 90,
+    "fpa_score": 96,
+    "tier": "High UK Finance Impact",
+    "func_tag": "💷 UK Finance & Market Pulse",
+    "summary": "Market intelligence via EY ('The future of audit in the UK') examines how The future of audit in is navigating the future of audit in the UK, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
+    "raw_summary": "",
+    "benefit": "UK Finance & Market Intelligence (EY · The future of audit in): Tracks how developments in 'The future of audit in the UK' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
+    "risk_angle": "Market and technology shifts around the future of audit in the UK require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
+    "action_item": "Assess the relevance of 'The future of audit in the UK' (EY) during your next monthly finance leadership or investment committee review.",
+    "is_new": true
+  },
+  {
+    "id": "item-6829a6b9",
+    "title": "Japan’s finance leaders are ready to put AI to work, and say it starts with trusted data",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObk9wVC1uMEhCal9ESDcyYmtRUU9VWjJDbWhndEE0c2RMV0QxQS1iN0RKT0pmUnBMdUhtY1NObUJQVERxalprWWNCWDA4eldPZzJPcDlKMUlmU3hlU2ZwSzNzQjJwakJtNzBSRElPVHU4VVRrR1BwMGpQSl94a05td19KdFBkNlpSLTFLU3RzMA?oc=5",
+    "source": "Wolters Kluwer",
+    "pub_domain": "ukfinance.org.uk",
+    "category": "UK Finance & CFO AI",
+    "published_at": "2026-12-13 14:49 UTC",
+    "date_key": "2026-12-13",
+    "date_label": "13 Dec 2026",
+    "score": 90,
+    "cfo_score": 100,
+    "audit_score": 90,
+    "fpa_score": 96,
+    "tier": "High UK Finance Impact",
+    "func_tag": "💷 UK Finance & Market Pulse",
+    "summary": "Market intelligence via Wolters Kluwer ('Japan’s finance leaders are ready to put AI to work, and say it starts with trusted data') examines how Japan’s finance leaders is navigating japan’s finance leaders are ready to put AI to work, and say it starts with trusted data, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
+    "raw_summary": "",
+    "benefit": "UK Finance & Market Intelligence (Wolters Kluwer · Japan’s finance leaders): Tracks how developments in 'Japan’s finance leaders are ready to put AI to work, an' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
+    "risk_angle": "Market and technology shifts around japan’s finance leaders are ready to put AI to work, an require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
+    "action_item": "Assess the relevance of 'Japan’s finance leaders are ready to put AI to work, an' (Wolters Kluwer) during your next monthly finance leadership or investment committee review.",
+    "is_new": true
+  },
+  {
+    "id": "item-303a8502",
+    "title": "Zero-Trust AI Agents in Accounting and CRM: Gateways, Scoped Connectors, and Empty-State Truthfulness + Video",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxX3htUmJEMzFzcjRFdndQUlFXVUcwWnhaZHplbk1GZ2xLbHdZdjhjM1RxNjZ4bFg3NWpz?oc=5",
+    "source": "Howl.Link",
+    "pub_domain": "howl.link",
+    "category": "UK Finance & CFO AI",
+    "published_at": "2026-12-13 21:45 UTC",
+    "date_key": "2026-12-13",
+    "date_label": "13 Dec 2026",
+    "score": 90,
+    "cfo_score": 100,
+    "audit_score": 90,
+    "fpa_score": 96,
+    "tier": "High UK Finance Impact",
+    "func_tag": "💷 UK Finance & Market Pulse",
+    "summary": "Market intelligence via Howl.Link ('Zero-Trust AI Agents in Accounting and CRM: Gateways, Scoped Connectors, and Empty-State Truthfulness + Video') examines how Zero-Trust AI Agents in Accounting and CRM is navigating gateways, Scoped Connectors, and Empty-State Truthfulness + Video, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
+    "raw_summary": "",
+    "benefit": "UK Finance & Market Intelligence (Howl.Link · Zero-Trust AI Agents in Accounting and CRM): Tracks how developments in 'Zero-Trust AI Agents in Accounting and CRM: Gateways, S' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
+    "risk_angle": "Market and technology shifts around gateways, Scoped Connectors, and Empty-State Truthfulne require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
+    "action_item": "Assess the relevance of 'Zero-Trust AI Agents in Accounting and CRM: Gateways, S' (Howl.Link) during your next monthly finance leadership or investment committee review.",
+    "is_new": true
+  },
+  {
     "id": "item-c66590fd",
     "title": "IFRS 18 in 2027: operating profit and transfer pricing",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44ZFdteUl0STNSQmV5eVFPVzlCUklVcTJ4TENzQjVIR3lOQjhlMnZPTWRzNWx3cjVXcHBpYUl1RDk3VXdELWgzVERDR3d0enJldFpjOVZnTnpDaGViRnJoWHozOUU4Qk04NWFoNXg1RlV2ZFk?oc=5",
@@ -388,7 +434,7 @@
     "benefit": "UK Finance & Market Intelligence (KPMG International · IFRS 18 in 2027): Tracks how developments in 'IFRS 18 in 2027: operating profit and transfer pricing' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
     "risk_angle": "Market and technology shifts around operating profit and transfer pricing require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
     "action_item": "Assess the relevance of 'IFRS 18 in 2027: operating profit and transfer pricing' (KPMG International) during your next monthly finance leadership or investment committee review.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-27b934f3",
@@ -411,7 +457,7 @@
     "benefit": "UK Finance & Market Intelligence (MLQ.ai · UK watchdog finds motor finance): Tracks how developments in 'UK watchdog finds motor finance claims firms spend 18x ' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
     "risk_angle": "Market and technology shifts around UK watchdog finds motor finance claims firms spend 18x  require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
     "action_item": "Assess the relevance of 'UK watchdog finds motor finance claims firms spend 18x ' (MLQ.ai) during your next monthly finance leadership or investment committee review.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-c36a007d",
@@ -434,7 +480,7 @@
     "benefit": "UK Finance & Market Intelligence (ING Think · UK economy stagnates in October): Tracks how developments in 'UK economy stagnates in October after remarkable growth' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
     "risk_angle": "Market and technology shifts around UK economy stagnates in October after remarkable growth require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
     "action_item": "Assess the relevance of 'UK economy stagnates in October after remarkable growth' (ING Think) during your next monthly finance leadership or investment committee review.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-042b2d1e",
@@ -457,7 +503,7 @@
     "benefit": "UK Finance & Market Intelligence (Investing.com UK · Form 4 Palladyne AI Corp): Tracks how developments in 'Form 4 Palladyne AI Corp: Trevor Thatcher (CFO) For: 11' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
     "risk_angle": "Market and technology shifts around trevor Thatcher (CFO) For: 11 December require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
     "action_item": "Assess the relevance of 'Form 4 Palladyne AI Corp: Trevor Thatcher (CFO) For: 11' (Investing.com UK) during your next monthly finance leadership or investment committee review.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-a1a6095c",
@@ -480,7 +526,7 @@
     "benefit": "UK Finance & Market Intelligence (HackerNoon · AI Search Has a Citation): Tracks how developments in 'AI Search Has a Citation Accounting Problem' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
     "risk_angle": "Market and technology shifts around AI Search Has a Citation Accounting Problem require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
     "action_item": "Assess the relevance of 'AI Search Has a Citation Accounting Problem' (HackerNoon) during your next monthly finance leadership or investment committee review.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-837a03d1",
@@ -489,7 +535,7 @@
     "source": "FF News",
     "pub_domain": "ffnews.com",
     "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-12 17:42 UTC",
+    "published_at": "2026-12-13 06:56 UTC",
     "date_key": "2026-12-12",
     "date_label": "12 Dec 2026",
     "score": 90,
@@ -503,7 +549,7 @@
     "benefit": "UK Finance & Market Intelligence (FF News · Fintech Appointments – CEO, CFO): Tracks how developments in 'Fintech Appointments – CEO, CFO & Board Moves' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
     "risk_angle": "Market and technology shifts around fintech Appointments – CEO, CFO & Board Moves require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
     "action_item": "Assess the relevance of 'Fintech Appointments – CEO, CFO & Board Moves' (FF News) during your next monthly finance leadership or investment committee review.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-5298ad82",
@@ -526,7 +572,7 @@
     "benefit": "UK Finance & Market Intelligence (kalkine.com · Palladyne AI CFO Thatcher Cancels): Tracks how developments in 'Palladyne AI CFO Thatcher Cancels 147,541-Share RSU Awa' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
     "risk_angle": "Market and technology shifts around palladyne AI CFO Thatcher Cancels 147,541-Share RSU Awa require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
     "action_item": "Assess the relevance of 'Palladyne AI CFO Thatcher Cancels 147,541-Share RSU Awa' (kalkine.com) during your next monthly finance leadership or investment committee review.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-f8489cd1",
@@ -673,7 +719,7 @@
     "source": "Deloitte",
     "pub_domain": "deloitte.com",
     "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-09 08:19 UTC",
+    "published_at": "2026-12-13 15:37 UTC",
     "date_key": "2026-12-09",
     "date_label": "9 Dec 2026",
     "score": 90,
@@ -1104,144 +1150,6 @@
     "is_new": false
   },
   {
-    "id": "item-75608859",
-    "title": "2026 UK-US bilateral foreign direct investments",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tUTNTNFBtVGRCUGtRdkEwN3dZeENIT3pySWppZ1hqNXI3RWkyLWJOSXhtX1RHNllXY29zTlNoZUMxelN2dmN0RXVZUWNrQ2p1eWNZLVdHdEVBNVNaWGpyR2lzM2RxLW5adWhUb2ZwYjJMT0RqXy1mNS0wQk11RlE?oc=5",
-    "source": "EY",
-    "pub_domain": "ey.com",
-    "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-05 18:56 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 90,
-    "cfo_score": 100,
-    "audit_score": 90,
-    "fpa_score": 96,
-    "tier": "High UK Finance Impact",
-    "func_tag": "💷 UK Finance & Market Pulse",
-    "summary": "Market intelligence via EY ('2026 UK-US bilateral foreign direct investments') examines how 2026 UK-US bilateral foreign direct is navigating 2026 UK-US bilateral foreign direct investments, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
-    "raw_summary": "",
-    "benefit": "UK Finance & Market Intelligence (EY · 2026 UK-US bilateral foreign direct): Tracks how developments in '2026 UK-US bilateral foreign direct investments' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
-    "risk_angle": "Market and technology shifts around 2026 UK-US bilateral foreign direct investments require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
-    "action_item": "Assess the relevance of '2026 UK-US bilateral foreign direct investments' (EY) during your next monthly finance leadership or investment committee review.",
-    "is_new": false
-  },
-  {
-    "id": "item-6b58a6eb",
-    "title": "Meta launches Muse in UK as banks push AI fraud liability",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNG9ESmpPVnE3V05mcDRHc2NYbkdYS0pZZVY4Ung0cW90dndrMzM4RGRtajRGakI2cGVPSkdOaTFJLVlQOUdpNjZvTDFHMDNiVGliTk9FSl9LMUVmdmJnamtTSTZ4WXNWdUJfbjgtMVlETThMam9INlFtNmJYd2lQZ0JYdElBWGtMR2RwdQ?oc=5",
-    "source": "AI Weekly",
-    "pub_domain": "ukfinance.org.uk",
-    "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-06 10:59 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 90,
-    "cfo_score": 100,
-    "audit_score": 90,
-    "fpa_score": 96,
-    "tier": "High UK Finance Impact",
-    "func_tag": "💷 UK Finance & Market Pulse",
-    "summary": "Market intelligence via AI Weekly ('Meta launches Muse in UK as banks push AI fraud liability') examines how Meta is navigating meta launches Muse in UK as banks push AI fraud liability, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
-    "raw_summary": "",
-    "benefit": "UK Finance & Market Intelligence (AI Weekly · Meta): Tracks how developments in 'Meta launches Muse in UK as banks push AI fraud liabili' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
-    "risk_angle": "Market and technology shifts around meta launches Muse in UK as banks push AI fraud liabili require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
-    "action_item": "Assess the relevance of 'Meta launches Muse in UK as banks push AI fraud liabili' (AI Weekly) during your next monthly finance leadership or investment committee review.",
-    "is_new": false
-  },
-  {
-    "id": "item-482ec3f1",
-    "title": "The Best Accounting Software for Small Businesses in 2026",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSVAzcEVWZFRMbFZ5Z0pIWmp1am5IdWR5MnF3VTRaMzU2Q2xsT2VCUXdFX2hFamQwNVByNHN0ZmtqaXI4RGx0eVd0S2Z2WTU4UDBhRklXOWlWdjRwNlU2Y2oxWUplNmYyQ1RIRUFEOFRKOEVxNlYxMFVLNlpMMXVYU2lkWW9WdGhXRTBNaEJn?oc=5",
-    "source": "PCMag UK",
-    "pub_domain": "ukfinance.org.uk",
-    "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-05 17:00 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 90,
-    "cfo_score": 100,
-    "audit_score": 90,
-    "fpa_score": 96,
-    "tier": "High UK Finance Impact",
-    "func_tag": "💷 UK Finance & Market Pulse",
-    "summary": "Market intelligence via PCMag UK ('The Best Accounting Software for Small Businesses in 2026') examines how The Best Accounting Software for is navigating the Best Accounting Software for Small Businesses in 2026, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
-    "raw_summary": "",
-    "benefit": "UK Finance & Market Intelligence (PCMag UK · The Best Accounting Software for): Tracks how developments in 'The Best Accounting Software for Small Businesses in 20' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
-    "risk_angle": "Market and technology shifts around the Best Accounting Software for Small Businesses in 20 require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
-    "action_item": "Assess the relevance of 'The Best Accounting Software for Small Businesses in 20' (PCMag UK) during your next monthly finance leadership or investment committee review.",
-    "is_new": false
-  },
-  {
-    "id": "item-c5e3067e",
-    "title": "RFB Legal expands real estate finance team",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU1ltN3VIUVlzOGlLTXRJcXdGdUdsazJRTkNxZ1UzZ0pNRFZ1U0tGWXk3cTVFNmxtWVFRcnZwa1J4WmFLMk1NTjFOR0tJdm1NMk5RRDYtM0ZtVmpIQUFfazg3WkE1OTZxOWpPOGg3NkFyMklZSjBPV1REUk43cXdSOW5TSzZPX2d3N3pj?oc=5",
-    "source": "Bdaily",
-    "pub_domain": "ukfinance.org.uk",
-    "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-06 09:21 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 90,
-    "cfo_score": 100,
-    "audit_score": 90,
-    "fpa_score": 96,
-    "tier": "High UK Finance Impact",
-    "func_tag": "💷 UK Finance & Market Pulse",
-    "summary": "Market intelligence via Bdaily ('RFB Legal expands real estate finance team') examines how RFB Legal is navigating rFB Legal expands real estate finance team, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
-    "raw_summary": "",
-    "benefit": "UK Finance & Market Intelligence (Bdaily · RFB Legal): Tracks how developments in 'RFB Legal expands real estate finance team' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
-    "risk_angle": "Market and technology shifts around rFB Legal expands real estate finance team require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
-    "action_item": "Assess the relevance of 'RFB Legal expands real estate finance team' (Bdaily) during your next monthly finance leadership or investment committee review.",
-    "is_new": false
-  },
-  {
-    "id": "item-42ec73fc",
-    "title": "Ali H. Khazem Joins H.Y Group as Group CFO",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wR283YUk3SGRfVGdYaHJnaU1oYlQxUG8tdkVQUHdYdW5mTFByMUU1bVppbVoxazY5UjlSQ2F2RDZUZms2OUpCOG1ybXVobjhXS2k1NFJtWVE0NjdTYm5YenVnSExxajVVX2xhbXZ3?oc=5",
-    "source": "https://hrtoday.in/",
-    "pub_domain": "ukfinance.org.uk",
-    "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-06 13:31 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 90,
-    "cfo_score": 100,
-    "audit_score": 90,
-    "fpa_score": 96,
-    "tier": "High UK Finance Impact",
-    "func_tag": "💷 UK Finance & Market Pulse",
-    "summary": "Market intelligence via https://hrtoday.in/ ('Ali H. Khazem Joins H.Y Group as Group CFO') examines how Ali H. Khazem Joins H.Y is navigating ali H. Khazem Joins H.Y Group as Group CFO, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
-    "raw_summary": "",
-    "benefit": "UK Finance & Market Intelligence (https://hrtoday.in/ · Ali H. Khazem Joins H.Y): Tracks how developments in 'Ali H. Khazem Joins H.Y Group as Group CFO' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
-    "risk_angle": "Market and technology shifts around ali H. Khazem Joins H.Y Group as Group CFO require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
-    "action_item": "Assess the relevance of 'Ali H. Khazem Joins H.Y Group as Group CFO' (https://hrtoday.in/) during your next monthly finance leadership or investment committee review.",
-    "is_new": false
-  },
-  {
-    "id": "item-2fc5b05d",
-    "title": "England Puts AI in the Curriculum From Age Five. The Teacher Certification Gap Training Partners Can Fill",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzhiNHNuMW1HZFNSaXQxVVY1Vzh5RlVyTmNyU2paMEI3dl9BWVp4QzhUNlJ6cGtzX1ptcDlPemFQc3pXYWZ5TGhOYmdhR2pSanMza0Z0WGFfeXNqTFo5Q2tUQzc3QjVUUGZtWlN5MU42MDdOU3hnUXpRYy00ZHQ3Q1JaR1hQdTFBSDVOcXVCV2c1cktWOTNKMHNFWXpJWW55S1JZN3MxaE1tVUhWU2FNdmVZVTBqMzZDNU91T0xuVEhtTnI5MFUxY3ZLNVpISnM?oc=5",
-    "source": "AICERTs",
-    "pub_domain": "ukfinance.org.uk",
-    "category": "UK Finance & CFO AI",
-    "published_at": "2026-12-05 17:17 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 90,
-    "cfo_score": 100,
-    "audit_score": 90,
-    "fpa_score": 96,
-    "tier": "High UK Finance Impact",
-    "func_tag": "💷 UK Finance & Market Pulse",
-    "summary": "Market intelligence via AICERTs ('England Puts AI in the Curriculum From Age Five. The Teacher Certification Gap Training Partners Can Fill') examines how England Puts AI in the is navigating england Puts AI in the Curriculum From Age Five. The Teacher Certification Gap Training Partners Can Fill, highlighting capital-allocation, governance, and technology adoption implications for UK financial leaders.",
-    "raw_summary": "",
-    "benefit": "UK Finance & Market Intelligence (AICERTs · England Puts AI in the): Tracks how developments in 'England Puts AI in the Curriculum From Age Five. The Te' influence capital allocation, vendor risk, and operational strategy for UK finance teams.",
-    "risk_angle": "Market and technology shifts around england Puts AI in the Curriculum From Age Five. The Te require ongoing monitoring of counterparty exposure, cost assumptions, and governance controls.",
-    "action_item": "Assess the relevance of 'England Puts AI in the Curriculum From Age Five. The Te' (AICERTs) during your next monthly finance leadership or investment committee review.",
-    "is_new": false
-  },
-  {
     "id": "item-1221b6ac",
     "title": "Researchers derailed AI cyberattacks with video games",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -1262,7 +1170,7 @@
     "benefit": "Enterprise AI Security Posture (Researchers derailed AI cyberattacks with): Tracks how security teams and frontier labs detect model misalignment, patch supply-chain backdoors, and contain autonomous agent actions.",
     "risk_angle": "Security vulnerabilities across researchers derailed AI cyberattacks with video games can expose developer credentials, internal codebases, or connected financial databases to unauthorized access.",
     "action_item": "Share this The Verge AI security update on 'Researchers derailed AI cyberattacks with video games' with your CISO and internal audit lead to verify that IDE extensions, model APIs, and agent permissions are continuously monitored.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-f7dad23e",
@@ -1308,29 +1216,6 @@
     "benefit": "Enterprise AI Security Posture (The transition to post-quantum cryptography): Tracks how security teams and frontier labs detect model misalignment, patch supply-chain backdoors, and contain autonomous agent actions.",
     "risk_angle": "Security vulnerabilities across the transition to post-quantum cryptography is urgent b can expose developer credentials, internal codebases, or connected financial databases to unauthorized access.",
     "action_item": "Share this The Verge AI security update on 'The transition to post-quantum cryptography is urgent b' with your CISO and internal audit lead to verify that IDE extensions, model APIs, and agent permissions are continuously monitored.",
-    "is_new": false
-  },
-  {
-    "id": "item-03ab832c",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "source": "TechCrunch AI",
-    "pub_domain": "techcrunch.com",
-    "category": "Tech & AI News",
-    "published_at": "2026-12-05 20:22 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 83,
-    "cfo_score": 87,
-    "audit_score": 95,
-    "fpa_score": 83,
-    "tier": "Finance Ops & Productivity",
-    "func_tag": "🔒 AI Security & Controls",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "raw_summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "benefit": "Enterprise AI Security Posture (OpenAI and Anthropic say newfound): Tracks how security teams and frontier labs detect model misalignment, patch supply-chain backdoors, and contain autonomous agent actions.",
-    "risk_angle": "Security vulnerabilities across openAI and Anthropic say newfound cryptography vulnerab can expose developer credentials, internal codebases, or connected financial databases to unauthorized access.",
-    "action_item": "Share this TechCrunch AI security update on 'OpenAI and Anthropic say newfound cryptography vulnerab' with your CISO and internal audit lead to verify that IDE extensions, model APIs, and agent permissions are continuously monitored.",
     "is_new": false
   },
   {
@@ -1630,7 +1515,7 @@
     "benefit": "AI Compute & Infrastructure Economics (OpenAI’s new water and power numbers): Tracks how 'OpenAI’s new water and power numbers are missing the' shapes power-grid bottlenecks, financing guarantees, and hardware costs driving enterprise cloud AI pricing.",
     "risk_angle": "Escalating data-center power, environmental permitting, and financing pressures around openAI’s new water and power numbers are missing t can translate into regional cloud capacity constraints and higher API unit costs.",
     "action_item": "Factor cloud compute and energy pass-through costs highlighted in 'OpenAI’s new water and power numbers are missing t' into your 3-year IT cloud FinOps budget and vendor financing assessments.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-869e6acd",
@@ -1702,50 +1587,27 @@
     "is_new": false
   },
   {
-    "id": "item-e6b718ed",
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "id": "item-602f3ea3",
+    "title": "Claude users’ biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "source": "TechCrunch AI",
     "pub_domain": "techcrunch.com",
     "category": "Tech & AI News",
-    "published_at": "2026-12-06 16:32 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 75,
-    "cfo_score": 80,
-    "audit_score": 75,
-    "fpa_score": 89,
+    "published_at": "2026-12-13 19:33 UTC",
+    "date_key": "2026-12-13",
+    "date_label": "13 Dec 2026",
+    "score": 74,
+    "cfo_score": 79,
+    "audit_score": 74,
+    "fpa_score": 88,
     "tier": "Finance Ops & Productivity",
-    "func_tag": "⚡ Cloud & Compute Infra",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”. Tracks data-center financing, power-grid commitments, and hyperscale infrastructure economics.",
-    "raw_summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-    "benefit": "AI Compute & Infrastructure Economics (Pangram CEO): Tracks how 'Pangram CEO says we should ‘not pretend’ its AI dete' shapes power-grid bottlenecks, financing guarantees, and hardware costs driving enterprise cloud AI pricing.",
-    "risk_angle": "Escalating data-center power, environmental permitting, and financing pressures around pangram CEO says we should ‘not pretend’ its AI de can translate into regional cloud capacity constraints and higher API unit costs.",
-    "action_item": "Factor cloud compute and energy pass-through costs highlighted in 'Pangram CEO says we should ‘not pretend’ its AI de' into your 3-year IT cloud FinOps budget and vendor financing assessments.",
-    "is_new": false
-  },
-  {
-    "id": "item-f9c8f6bb",
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "source": "The Verge AI",
-    "pub_domain": "theverge.com",
-    "category": "Tech & AI News",
-    "published_at": "2026-12-05 22:46 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 75,
-    "cfo_score": 80,
-    "audit_score": 75,
-    "fpa_score": 89,
-    "tier": "Finance Ops & Productivity",
-    "func_tag": "⚡ Cloud & Compute Infra",
-    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-    "raw_summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to…",
-    "benefit": "AI Compute & Infrastructure Economics (Brooklyn art space faces backlash): Tracks how 'Brooklyn art space faces backlash after hosting Pala' shapes power-grid bottlenecks, financing guarantees, and hardware costs driving enterprise cloud AI pricing.",
-    "risk_angle": "Escalating data-center power, environmental permitting, and financing pressures around brooklyn art space faces backlash after hosting Pa can translate into regional cloud capacity constraints and higher API unit costs.",
-    "action_item": "Factor cloud compute and energy pass-through costs highlighted in 'Brooklyn art space faces backlash after hosting Pa' into your 3-year IT cloud FinOps budget and vendor financing assessments.",
-    "is_new": false
+    "func_tag": "🧠 Frontier Models & Labs",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. Covers frontier lab developments and enterprise model capabilities from Claude users’ biggest request.",
+    "raw_summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "benefit": "Frontier Lab & Model Intelligence (Claude users’ biggest request): Keeps technology and finance leaders informed on how 'Claude users’ biggest request is AI safety' shifts enterprise copilot capabilities, vendor credit profiles, and licensing.",
+    "risk_angle": "Rapid frontier model updates and commercial shifts around claude users’ biggest request is AI safety require version pinning and governance review so automated enterprise workflows remain stable.",
+    "action_item": "Evaluate how Claude users’ biggest request's update ('Claude users’ biggest request is AI safety') impacts your approved enterprise model catalog, workspace integrations, or AI vendor risk scorecard.",
+    "is_new": true
   },
   {
     "id": "item-2f46df91",
@@ -1768,7 +1630,7 @@
     "benefit": "Frontier Lab & Model Intelligence (Ex-OpenAI and Anthropic safety insiders): Keeps technology and finance leaders informed on how 'Ex-OpenAI and Anthropic safety insiders turn to lawmake' shifts enterprise copilot capabilities, vendor credit profiles, and licensing.",
     "risk_angle": "Rapid frontier model updates and commercial shifts around ex-OpenAI and Anthropic safety insiders turn to lawmake require version pinning and governance review so automated enterprise workflows remain stable.",
     "action_item": "Evaluate how Ex-OpenAI and Anthropic safety insiders's update ('Ex-OpenAI and Anthropic safety insiders turn to la') impacts your approved enterprise model catalog, workspace integrations, or AI vendor risk scorecard.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-77edadc1",
@@ -1791,7 +1653,7 @@
     "benefit": "Frontier Lab & Model Intelligence (OpenAI reportedly sees major revenue): Keeps technology and finance leaders informed on how 'OpenAI reportedly sees major revenue slowdown' shifts enterprise copilot capabilities, vendor credit profiles, and licensing.",
     "risk_angle": "Rapid frontier model updates and commercial shifts around openAI reportedly sees major revenue slowdown require version pinning and governance review so automated enterprise workflows remain stable.",
     "action_item": "Evaluate how OpenAI reportedly sees major revenue's update ('OpenAI reportedly sees major revenue slowdown') impacts your approved enterprise model catalog, workspace integrations, or AI vendor risk scorecard.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-6038bf24",
@@ -2274,7 +2136,7 @@
     "benefit": "Inference Efficiency & Compute Economics (SoPhy): Tracks algorithmic advances in physically Plausible Video Generation via Self-Distilla that lower the cost of running long-context enterprise LLMs.",
     "risk_angle": "Aggressive model compression, sparse attention, or distillation must be validated against domain-specific financial benchmarks to ensure numerical precision is preserved.",
     "action_item": "Have your ML/platform engineering team track SoPhy when evaluating low-latency model serving or fine-tuning configurations for long-document enterprise workloads.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-88c760bc",
@@ -2293,11 +2155,11 @@
     "tier": "General AI & Research",
     "func_tag": "🔬 Model Efficiency Paper",
     "summary": "Introduces EffiMem, a research framework addressing efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization. Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs.",
-    "raw_summary": "[2 upvotes] Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate…",
+    "raw_summary": "[4 upvotes] Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate…",
     "benefit": "Inference Efficiency & Compute Economics (EffiMem): Tracks algorithmic advances in efficient Multimodal Agent Memory through Joint Fidelit that lower the cost of running long-context enterprise LLMs.",
     "risk_angle": "Aggressive model compression, sparse attention, or distillation must be validated against domain-specific financial benchmarks to ensure numerical precision is preserved.",
     "action_item": "Have your ML/platform engineering team track EffiMem when evaluating low-latency model serving or fine-tuning configurations for long-document enterprise workloads.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-11a9b39d",
@@ -2316,11 +2178,11 @@
     "tier": "General AI & Research",
     "func_tag": "🔬 Model Efficiency Paper",
     "summary": "Introduces Causal Self Forcing, a research framework addressing causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation. Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students.",
-    "raw_summary": "[27 upvotes] Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far…",
+    "raw_summary": "[31 upvotes] Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far…",
     "benefit": "Inference Efficiency & Compute Economics (Causal Self Forcing): Tracks algorithmic advances in causal Teachers Beat Bidirectional Teachers in Interact that lower the cost of running long-context enterprise LLMs.",
     "risk_angle": "Aggressive model compression, sparse attention, or distillation must be validated against domain-specific financial benchmarks to ensure numerical precision is preserved.",
     "action_item": "Have your ML/platform engineering team track Causal Self Forcing when evaluating low-latency model serving or fine-tuning configurations for long-document enterprise workloads.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-9fbd5a58",
@@ -2415,29 +2277,6 @@
     "is_new": false
   },
   {
-    "id": "item-504b2cf7",
-    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-    "url": "https://arxiv.org/abs/2612.06318v1",
-    "source": "ArXiv (cs.AI / cs.LG)",
-    "pub_domain": "arxiv.org",
-    "category": "Research Papers",
-    "published_at": "2026-12-06 08:00 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 60,
-    "cfo_score": 65,
-    "audit_score": 60,
-    "fpa_score": 74,
-    "tier": "General AI & Research",
-    "func_tag": "🔬 Model Efficiency Paper",
-    "summary": "Introduces LiteCa, a research framework addressing memory-Efficient Feature Caching for Diffusion Acceleration. Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps.",
-    "raw_summary": "Introduces LiteCa, a research framework addressing memory-Efficient Feature Caching for Diffusion Acceleration. Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps.",
-    "benefit": "Inference Efficiency & Compute Economics (LiteCa): Tracks algorithmic advances in memory-Efficient Feature Caching for Diffusion Accelera that lower the cost of running long-context enterprise LLMs.",
-    "risk_angle": "Aggressive model compression, sparse attention, or distillation must be validated against domain-specific financial benchmarks to ensure numerical precision is preserved.",
-    "action_item": "Have your ML/platform engineering team track LiteCa when evaluating low-latency model serving or fine-tuning configurations for long-document enterprise workloads.",
-    "is_new": false
-  },
-  {
     "id": "item-51f6a846",
     "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
     "url": "https://arxiv.org/abs/2612.17347v1",
@@ -2458,7 +2297,7 @@
     "benefit": "Foundation Model R&D (MI-MMSearch): Advances academic understanding of multi-Image Vision Centric Benchmark for Multimodal Agentic Searc, informing next-generation multimodal and reasoning architectures.",
     "risk_angle": "Early-stage academic methods like MI-MMSearch require extensive enterprise hardening and reproducibility checks before production adoption.",
     "action_item": "Log MI-MMSearch in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-def8b02a",
@@ -2481,7 +2320,7 @@
     "benefit": "Foundation Model R&D (Learning Electron Densities for Quantum-Informed): Advances academic understanding of learning Electron Densities for Quantum-Informed Modeling of Biol, informing next-generation multimodal and reasoning architectures.",
     "risk_angle": "Early-stage academic methods like Learning Electron Densities for Quantum-Informed require extensive enterprise hardening and reproducibility checks before production adoption.",
     "action_item": "Log Learning Electron Densities for Quantum-Informed in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-66e2dd97",
@@ -2504,7 +2343,7 @@
     "benefit": "Foundation Model R&D (Agentic Video Motion Editing with): Advances academic understanding of agentic Video Motion Editing with Point Tracks, informing next-generation multimodal and reasoning architectures.",
     "risk_angle": "Early-stage academic methods like Agentic Video Motion Editing with require extensive enterprise hardening and reproducibility checks before production adoption.",
     "action_item": "Log Agentic Video Motion Editing with in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-b9676f43",
@@ -2527,7 +2366,7 @@
     "benefit": "Foundation Model R&D (Mini-Frontier-Lab): Advances academic understanding of can Agents Automate AI Research and Train Language Models from Sc, informing next-generation multimodal and reasoning architectures.",
     "risk_angle": "Early-stage academic methods like Mini-Frontier-Lab require extensive enterprise hardening and reproducibility checks before production adoption.",
     "action_item": "Log Mini-Frontier-Lab in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-69faaf25",
@@ -2546,11 +2385,11 @@
     "tier": "General AI & Research",
     "func_tag": "🔬 Foundation R&D Paper",
     "summary": "Introduces OmniDiMM, a research framework addressing bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling. The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities.",
-    "raw_summary": "[0 upvotes] The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate…",
+    "raw_summary": "[2 upvotes] The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate…",
     "benefit": "Foundation Model R&D (OmniDiMM): Advances academic understanding of bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling, informing next-generation multimodal and reasoning architectures.",
     "risk_angle": "Early-stage academic methods like OmniDiMM require extensive enterprise hardening and reproducibility checks before production adoption.",
     "action_item": "Log OmniDiMM in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-b50641ee",
@@ -2569,11 +2408,11 @@
     "tier": "General AI & Research",
     "func_tag": "🔬 Foundation R&D Paper",
     "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. Contributes technical benchmarks and architectural insights for advancing reliability in preserving Task Principles in Recursive Self-Play.",
-    "raw_summary": "[2 upvotes] Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the…",
+    "raw_summary": "[4 upvotes] Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the…",
     "benefit": "Foundation Model R&D (Preserving Task Principles in Recursive): Advances academic understanding of preserving Task Principles in Recursive Self-Play, informing next-generation multimodal and reasoning architectures.",
     "risk_angle": "Early-stage academic methods like Preserving Task Principles in Recursive require extensive enterprise hardening and reproducibility checks before production adoption.",
     "action_item": "Log Preserving Task Principles in Recursive in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-b0632685",
@@ -2596,7 +2435,7 @@
     "benefit": "Foundation Model R&D (Video and World Models Should): Advances academic understanding of video and World Models Should Understand the Arrow of Time, but C, informing next-generation multimodal and reasoning architectures.",
     "risk_angle": "Early-stage academic methods like Video and World Models Should require extensive enterprise hardening and reproducibility checks before production adoption.",
     "action_item": "Log Video and World Models Should in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-5198cd1e",
@@ -3358,119 +3197,73 @@
     "is_new": false
   },
   {
-    "id": "item-9c658201",
-    "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-    "url": "https://huggingface.co/papers/2612.04936",
-    "source": "HF Daily Papers",
-    "pub_domain": "huggingface.co",
-    "category": "Research Papers",
-    "published_at": "2026-12-06 08:00 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 56,
-    "cfo_score": 61,
-    "audit_score": 56,
-    "fpa_score": 70,
+    "id": "item-8f5741f3",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "source": "TechCrunch AI",
+    "pub_domain": "techcrunch.com",
+    "category": "Tech & AI News",
+    "published_at": "2026-12-13 21:51 UTC",
+    "date_key": "2026-12-13",
+    "date_label": "13 Dec 2026",
+    "score": 50,
+    "cfo_score": 50,
+    "audit_score": 50,
+    "fpa_score": 58,
     "tier": "General AI & Research",
-    "func_tag": "🔬 Foundation R&D Paper",
-    "summary": "Introduces Copanion, a research framework addressing towards a Trustworthy Autonomous Research Agent. Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings.",
-    "raw_summary": "Introduces Copanion, a research framework addressing towards a Trustworthy Autonomous Research Agent. Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings.",
-    "benefit": "Foundation Model R&D (Copanion): Advances academic understanding of towards a Trustworthy Autonomous Research Agent, informing next-generation multimodal and reasoning architectures.",
-    "risk_angle": "Early-stage academic methods like Copanion require extensive enterprise hardening and reproducibility checks before production adoption.",
-    "action_item": "Log Copanion in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": false
+    "func_tag": "🌐 Enterprise Tech & AI",
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products. Provides broader industry context on in 2027, Apple could launch smart glasses and so many iPhones as reported by TechCrunch AI.",
+    "raw_summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "benefit": "Industry & Workplace AI Context (In 2027, Apple · TechCrunch AI): Tracks how developments in 'In 2027, Apple could launch smart glasses and so many i' shape workforce policies, platform ecosystems, and digital strategy.",
+    "risk_angle": "Emerging shifts in in 2027, Apple could launch smart glasses and so many i can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
+    "action_item": "Note 'In 2027, Apple could launch smart glasses and so many i' (TechCrunch AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
+    "is_new": true
   },
   {
-    "id": "item-b90ae5be",
-    "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-    "url": "https://huggingface.co/papers/2610.10703",
-    "source": "HF Daily Papers",
-    "pub_domain": "huggingface.co",
-    "category": "Research Papers",
-    "published_at": "2026-12-06 08:00 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 56,
-    "cfo_score": 61,
-    "audit_score": 56,
-    "fpa_score": 70,
+    "id": "item-392619e7",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "source": "TechCrunch AI",
+    "pub_domain": "techcrunch.com",
+    "category": "Tech & AI News",
+    "published_at": "2026-12-13 16:00 UTC",
+    "date_key": "2026-12-13",
+    "date_label": "13 Dec 2026",
+    "score": 50,
+    "cfo_score": 50,
+    "audit_score": 50,
+    "fpa_score": 58,
     "tier": "General AI & Research",
-    "func_tag": "🔬 Foundation R&D Paper",
-    "summary": "Introduces Seeing Through the Glare, a research framework addressing a Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal. Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications.",
-    "raw_summary": "Introduces Seeing Through the Glare, a research framework addressing a Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal. Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications.",
-    "benefit": "Foundation Model R&D (Seeing Through the Glare): Advances academic understanding of a Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for E, informing next-generation multimodal and reasoning architectures.",
-    "risk_angle": "Early-stage academic methods like Seeing Through the Glare require extensive enterprise hardening and reproducibility checks before production adoption.",
-    "action_item": "Log Seeing Through the Glare in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": false
+    "func_tag": "🌐 Enterprise Tech & AI",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements. Provides broader industry context on there’s more to the AI viking slop that’s circulating the interne as reported by TechCrunch AI.",
+    "raw_summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "benefit": "Industry & Workplace AI Context (There’s more to the AI · TechCrunch AI): Tracks how developments in 'There’s more to the AI viking slop that’s circulating t' shape workforce policies, platform ecosystems, and digital strategy.",
+    "risk_angle": "Emerging shifts in there’s more to the AI viking slop that’s circulating t can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
+    "action_item": "Note 'There’s more to the AI viking slop that’s circulating t' (TechCrunch AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
+    "is_new": true
   },
   {
-    "id": "item-1decdf49",
-    "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-    "url": "https://huggingface.co/papers/2612.02599",
-    "source": "HF Daily Papers",
-    "pub_domain": "huggingface.co",
-    "category": "Research Papers",
-    "published_at": "2026-12-06 08:00 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 56,
-    "cfo_score": 61,
-    "audit_score": 56,
-    "fpa_score": 70,
+    "id": "item-4d64bf95",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "source": "TechCrunch AI",
+    "pub_domain": "techcrunch.com",
+    "category": "Tech & AI News",
+    "published_at": "2026-12-13 15:00 UTC",
+    "date_key": "2026-12-13",
+    "date_label": "13 Dec 2026",
+    "score": 50,
+    "cfo_score": 50,
+    "audit_score": 50,
+    "fpa_score": 58,
     "tier": "General AI & Research",
-    "func_tag": "🔬 Foundation R&D Paper",
-    "summary": "Introduces ARC3D, a research framework addressing agentic Reconstruction of Complete and Decomposable 3D Environments. Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world.",
-    "raw_summary": "Introduces ARC3D, a research framework addressing agentic Reconstruction of Complete and Decomposable 3D Environments. Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world.",
-    "benefit": "Foundation Model R&D (ARC3D): Advances academic understanding of agentic Reconstruction of Complete and Decomposable 3D Environmen, informing next-generation multimodal and reasoning architectures.",
-    "risk_angle": "Early-stage academic methods like ARC3D require extensive enterprise hardening and reproducibility checks before production adoption.",
-    "action_item": "Log ARC3D in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": false
-  },
-  {
-    "id": "item-d43ce859",
-    "title": "IPE: Inverse Physics Engine for Video",
-    "url": "https://huggingface.co/papers/2612.06280",
-    "source": "HF Daily Papers",
-    "pub_domain": "huggingface.co",
-    "category": "Research Papers",
-    "published_at": "2026-12-06 08:00 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 56,
-    "cfo_score": 61,
-    "audit_score": 56,
-    "fpa_score": 70,
-    "tier": "General AI & Research",
-    "func_tag": "🔬 Foundation R&D Paper",
-    "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene.",
-    "raw_summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene.",
-    "benefit": "Foundation Model R&D (IPE): Advances academic understanding of inverse Physics Engine for Video, informing next-generation multimodal and reasoning architectures.",
-    "risk_angle": "Early-stage academic methods like IPE require extensive enterprise hardening and reproducibility checks before production adoption.",
-    "action_item": "Log IPE in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": false
-  },
-  {
-    "id": "item-62e605f1",
-    "title": "Diffusion-Based View Synthesis Revisited",
-    "url": "https://huggingface.co/papers/2612.06207",
-    "source": "HF Daily Papers",
-    "pub_domain": "huggingface.co",
-    "category": "Research Papers",
-    "published_at": "2026-12-06 08:00 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 56,
-    "cfo_score": 61,
-    "audit_score": 56,
-    "fpa_score": 70,
-    "tier": "General AI & Research",
-    "func_tag": "🔬 Foundation R&D Paper",
-    "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations.",
-    "raw_summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations.",
-    "benefit": "Foundation Model R&D (Diffusion-Based View Synthesis Revisited): Advances academic understanding of diffusion-Based View Synthesis Revisited, informing next-generation multimodal and reasoning architectures.",
-    "risk_angle": "Early-stage academic methods like Diffusion-Based View Synthesis Revisited require extensive enterprise hardening and reproducibility checks before production adoption.",
-    "action_item": "Log Diffusion-Based View Synthesis Revisited in your technical R&D radar for quarterly review by data-science leads; no immediate finance workflow changes required.",
-    "is_new": false
+    "func_tag": "🌐 Enterprise Tech & AI",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks. Provides broader industry context on researchers found that video games like Tetris can hinder AI cybe as reported by TechCrunch AI.",
+    "raw_summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "benefit": "Industry & Workplace AI Context (Researchers found that video games like Tetris · TechCrunch AI): Tracks how developments in 'Researchers found that video games like Tetris can hind' shape workforce policies, platform ecosystems, and digital strategy.",
+    "risk_angle": "Emerging shifts in researchers found that video games like Tetris can hind can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
+    "action_item": "Note 'Researchers found that video games like Tetris can hind' (TechCrunch AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
+    "is_new": true
   },
   {
     "id": "item-1092c7a7",
@@ -3493,7 +3286,7 @@
     "benefit": "Industry & Workplace AI Context (Google may have paused its · TechCrunch AI): Tracks how developments in 'Google may have paused its work with data labeling star' shape workforce policies, platform ecosystems, and digital strategy.",
     "risk_angle": "Emerging shifts in google may have paused its work with data labeling star can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
     "action_item": "Note 'Google may have paused its work with data labeling star' (TechCrunch AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-cc071137",
@@ -3516,7 +3309,7 @@
     "benefit": "Industry & Workplace AI Context (Zoox co-founder’s newest project · TechCrunch AI): Tracks how developments in 'Zoox co-founder’s newest project is a shape-shifting de' shape workforce policies, platform ecosystems, and digital strategy.",
     "risk_angle": "Emerging shifts in zoox co-founder’s newest project is a shape-shifting de can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
     "action_item": "Note 'Zoox co-founder’s newest project is a shape-shifting de' (TechCrunch AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-c4d283eb",
@@ -3539,7 +3332,7 @@
     "benefit": "Industry & Workplace AI Context (AI fan films have none · The Verge AI): Tracks how developments in 'AI fan films have none of their low-budget predecessors' shape workforce policies, platform ecosystems, and digital strategy.",
     "risk_angle": "Emerging shifts in AI fan films have none of their low-budget predecessors can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
     "action_item": "Note 'AI fan films have none of their low-budget predecessors' (The Verge AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "item-d6611e3e",
@@ -4459,52 +4252,6 @@
     "benefit": "Industry & Workplace AI Context (Tidal · Ars Technica AI): Tracks how developments in 'Tidal is getting rid of 29 million AI songs nobody aske' shape workforce policies, platform ecosystems, and digital strategy.",
     "risk_angle": "Emerging shifts in tidal is getting rid of 29 million AI songs nobody aske can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
     "action_item": "Note 'Tidal is getting rid of 29 million AI songs nobody aske' (Ars Technica AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
-    "is_new": false
-  },
-  {
-    "id": "item-ad0bab3d",
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "source": "TechCrunch AI",
-    "pub_domain": "techcrunch.com",
-    "category": "Tech & AI News",
-    "published_at": "2026-12-05 18:51 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 50,
-    "cfo_score": 50,
-    "audit_score": 50,
-    "fpa_score": 58,
-    "tier": "General AI & Research",
-    "func_tag": "🌐 Enterprise Tech & AI",
-    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music. Provides broader industry context on youTube says it’s cutting off ‘fully AI’ tracks from subscription as reported by TechCrunch AI.",
-    "raw_summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-    "benefit": "Industry & Workplace AI Context (YouTube · TechCrunch AI): Tracks how developments in 'YouTube says it’s cutting off ‘fully AI’ tracks from su' shape workforce policies, platform ecosystems, and digital strategy.",
-    "risk_angle": "Emerging shifts in youTube says it’s cutting off ‘fully AI’ tracks from su can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
-    "action_item": "Note 'YouTube says it’s cutting off ‘fully AI’ tracks from su' (TechCrunch AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
-    "is_new": false
-  },
-  {
-    "id": "item-59c6f2f7",
-    "title": "YouTube is demonetizing AI music",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "source": "The Verge AI",
-    "pub_domain": "theverge.com",
-    "category": "Tech & AI News",
-    "published_at": "2026-12-06 16:21 UTC",
-    "date_key": "2026-12-06",
-    "date_label": "6 Dec 2026",
-    "score": 50,
-    "cfo_score": 50,
-    "audit_score": 50,
-    "fpa_score": 58,
-    "tier": "General AI & Research",
-    "func_tag": "🌐 Enterprise Tech & AI",
-    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
-    "raw_summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for…",
-    "benefit": "Industry & Workplace AI Context (YouTube · The Verge AI): Tracks how developments in 'YouTube is demonetizing AI music' shape workforce policies, platform ecosystems, and digital strategy.",
-    "risk_angle": "Emerging shifts in youTube is demonetizing AI music can influence employee expectations, shadow-IT usage, and platform vendor lock-in if not addressed in corporate IT policy.",
-    "action_item": "Note 'YouTube is demonetizing AI music' (The Verge AI) in your quarterly technology horizon scan to anticipate downstream impacts on workplace tooling and employee AI policies.",
     "is_new": false
   }
 ]
